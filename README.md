@@ -4,6 +4,8 @@ Aplikasi Todo List sederhana dengan autentikasi (Login JWT) dan operasi CRUD.
 Backend menggunakan **FastAPI (Python)**, frontend menggunakan **React + Vite**.
 Data todo disimpan di memory (list), sesuai ketentuan soal (tanpa database).
 
+**Video penjelasan:** https://youtu.be/X6nAFCnG8e4
+
 ---
 
 ## Daftar Isi
